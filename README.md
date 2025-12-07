@@ -35,9 +35,15 @@ const url = `https://ha-mcp-resources.rapid-math-bbad.workers.dev/${encoded}?typ
 
 ## Constraints
 
-- **Max size:** ~12-32KB of actual code (URL length limits)
+- **Max size:** ~24KB of source code (32KB base64-encoded URL path limit)
 - **Immutable:** Content is cached for 1 year (URL = content)
 - **Public:** No authentication, content is accessible to anyone with the URL
+
+## Privacy
+
+- **No logging:** Worker logs and observability are disabled
+- **No storage:** Content is never stored - decoded on-the-fly from URL
+- **No analytics:** No tracking or telemetry
 
 ## Local Development
 
@@ -55,7 +61,7 @@ pnpm test
 pnpm typecheck
 
 # Deploy
-pnpm deploy
+pnpm publish:worker
 ```
 
 ## Deployment

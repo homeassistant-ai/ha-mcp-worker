@@ -2,5 +2,11 @@ name = "ha-mcp-resources"
 main = "src/index.ts"
 compatibility_date = "2024-12-01"
 
+# Privacy: Disable all logging to avoid retaining user content
+logpush = false
+
+[observability]
+enabled = false
+
 [vars]
 ENVIRONMENT = "production"
